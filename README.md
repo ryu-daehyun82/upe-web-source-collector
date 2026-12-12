@@ -111,3 +111,7 @@ PII=harvester `pii_filter` · dedup=harvester `dedup` · PDF=`pdf-layer-rebuilde
 ## ⚠️ 원칙
 
 robots/terms/login/paywall/CAPTCHA 우회 금지 · raw snapshot 접근 제한 · 정책 게이트 통과 없이는 수집 금지 · high/blocked reuse risk 패턴은 생성엔진 전달 금지.
+
+## 라이선스
+
+[MIT](LICENSE). Copyright (c) 2026 dany. 외부 데이터셋은 각자의 라이선스를 따르며 이 저장소에 포함되지 않습니다.
