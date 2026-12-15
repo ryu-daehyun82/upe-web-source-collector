@@ -5,7 +5,7 @@ PDF → pdf_parser / PPTX → ppt_parser 로 구조 특징 추출 → 거버넌�
 
 사용:
   python scripts/ingest_kr_planning_docs.py \
-    --input ~/Downloads/korean_it_planning_docs \
+    --input ./data/planning_docs \
     --db-url sqlite+aiosqlite:///x.db --create-tables
 """
 from __future__ import annotations

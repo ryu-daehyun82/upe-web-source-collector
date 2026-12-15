@@ -6,7 +6,7 @@ original_text 는 abstraction_guard 가 leak_probe 로 처리 → 원문 미저�
 
 사용:
   python scripts/ingest_design2code.py \
-    --input ~/Downloads/opensource_web_designs/design2code \
+    --input ./data/design2code \
     --db-url sqlite+aiosqlite:///x.db --create-tables
 """
 from __future__ import annotations
